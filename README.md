@@ -244,6 +244,7 @@
 
 ### Mail API
 
+- [FairValid](https://fairvalid.com/help/api) - Verify supplied email addresses and bulk lists through a hosted API; account required, with limited monthly free credits and paid usage.
 - [Forward Email](https://forwardemail.net) - Email API, supports webhooks, free and privacy-focused email service.
 - [MailGun](https://www.mailgun.com) - Send, receive and track emails.
 - [SendGrid](https://sendgrid.com) - Email API and marketing platform.
