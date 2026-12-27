@@ -334,6 +334,7 @@ and digital goods, charge for services, accept donations, sell pre-orders and mo
 
 - [MailChimp](https://mailchimp.com) - Email marketing.
 - [Buffer](https://buffer.com/) - Social media posts scheduler.
+- [Sofia](https://www.sofia-post.com/en) - Turn photos into scheduled posts from WhatsApp.
 
 ### Live chat
 
